@@ -1,0 +1,504 @@
+2026-07-10 15:27:46,354 INFO Offline Agent started
+2026-07-10 15:27:50,832 INFO Loaded model Llama 3.2 1B Instruct with 0 MCP tools
+2026-07-10 15:27:53,168 INFO Chat query model=Llama 3.2 1B Instruct characters=5
+2026-07-10 15:29:17,709 INFO Offline Agent started
+2026-07-10 15:29:28,431 INFO Loaded model Llama 3.2 1B Instruct with 0 MCP tools
+2026-07-10 15:29:29,383 INFO Chat query model=Llama 3.2 1B Instruct characters=18
+2026-07-10 15:29:39,667 INFO Chat query model=Llama 3.2 1B Instruct characters=25
+2026-07-10 15:30:44,650 INFO Offline Agent started
+2026-07-10 15:30:44,650 INFO Settings saved
+2026-07-10 15:33:35,186 INFO Offline Agent started
+2026-07-10 15:33:50,833 INFO Loaded model Llama 3.2 1B Instruct with 0 MCP tools
+2026-07-10 15:34:39,825 INFO Chat query model=Llama 3.2 1B Instruct characters=28
+2026-07-10 15:35:01,418 INFO Chat query model=Llama 3.2 1B Instruct characters=89
+2026-07-10 15:36:19,758 INFO Offline Agent started
+2026-07-10 15:36:20,533 INFO Loaded model Llama 3.2 1B Instruct with 0 MCP tools
+2026-07-10 15:37:41,676 INFO Offline Agent started
+2026-07-10 15:37:42,433 INFO Loaded model Llama 3.2 1B Instruct with 0 MCP tools
+2026-07-10 15:38:08,022 INFO Chat query model=Llama 3.2 1B Instruct characters=47
+2026-07-10 15:38:59,150 INFO Chat query model=Llama 3.2 1B Instruct characters=20
+2026-07-10 15:40:24,713 INFO Offline Agent logging configured level=DEBUG
+2026-07-10 15:40:24,713 DEBUG Debug logging is active
+2026-07-10 15:40:24,786 DEBUG System sample cpu=0.0% ram=0.0%
+2026-07-10 15:40:25,522 INFO Loaded model Llama 3.2 1B Instruct with 0 MCP tools
+2026-07-10 15:40:26,888 DEBUG System sample cpu=0.0% ram=0.0%
+2026-07-10 15:40:28,933 DEBUG System sample cpu=0.0% ram=0.0%
+2026-07-10 15:40:30,933 DEBUG System sample cpu=0.0% ram=0.0%
+2026-07-10 15:40:32,934 DEBUG System sample cpu=0.0% ram=0.0%
+2026-07-10 15:40:34,934 DEBUG System sample cpu=0.0% ram=0.0%
+2026-07-10 15:40:36,934 DEBUG System sample cpu=0.0% ram=0.0%
+2026-07-10 15:40:38,934 DEBUG System sample cpu=0.0% ram=0.0%
+2026-07-10 15:40:40,934 DEBUG System sample cpu=0.0% ram=0.0%
+2026-07-10 15:40:42,933 DEBUG System sample cpu=0.0% ram=0.0%
+2026-07-10 15:40:44,933 DEBUG System sample cpu=0.0% ram=0.0%
+2026-07-10 15:40:46,934 DEBUG System sample cpu=0.0% ram=0.0%
+2026-07-10 15:40:48,934 DEBUG System sample cpu=0.0% ram=0.0%
+2026-07-10 15:40:50,934 DEBUG System sample cpu=0.0% ram=0.0%
+2026-07-10 15:40:52,934 DEBUG System sample cpu=0.0% ram=0.0%
+2026-07-10 15:40:54,934 DEBUG System sample cpu=0.0% ram=0.0%
+2026-07-10 15:40:56,934 DEBUG System sample cpu=0.0% ram=0.0%
+2026-07-10 15:40:58,934 DEBUG System sample cpu=0.0% ram=0.0%
+2026-07-10 15:41:00,933 DEBUG System sample cpu=0.0% ram=0.0%
+2026-07-10 15:41:02,934 DEBUG System sample cpu=0.0% ram=0.0%
+2026-07-10 15:41:04,934 DEBUG System sample cpu=0.0% ram=0.0%
+2026-07-10 15:41:06,934 DEBUG System sample cpu=0.0% ram=0.0%
+2026-07-10 15:41:08,934 DEBUG System sample cpu=0.0% ram=0.0%
+2026-07-10 15:41:10,933 DEBUG System sample cpu=0.0% ram=0.0%
+2026-07-10 15:41:12,934 DEBUG System sample cpu=0.0% ram=0.0%
+2026-07-10 15:41:14,934 DEBUG System sample cpu=0.0% ram=0.0%
+2026-07-10 15:41:16,933 DEBUG System sample cpu=0.0% ram=0.0%
+2026-07-10 15:41:17,102 INFO Chat query model=Llama 3.2 1B Instruct characters=30
+2026-07-10 15:41:18,933 DEBUG System sample cpu=0.0% ram=0.0%
+2026-07-10 15:41:20,934 DEBUG System sample cpu=0.0% ram=0.0%
+2026-07-10 15:41:22,933 DEBUG System sample cpu=0.0% ram=0.0%
+2026-07-10 15:41:24,934 DEBUG System sample cpu=0.0% ram=0.0%
+2026-07-10 15:41:26,934 DEBUG System sample cpu=0.0% ram=0.0%
+2026-07-10 15:41:28,933 DEBUG System sample cpu=0.0% ram=0.0%
+2026-07-10 15:41:30,933 DEBUG System sample cpu=0.0% ram=0.0%
+2026-07-10 15:41:32,934 DEBUG System sample cpu=0.0% ram=0.0%
+2026-07-10 15:41:34,933 DEBUG System sample cpu=0.0% ram=0.0%
+2026-07-10 15:41:36,934 DEBUG System sample cpu=0.0% ram=0.0%
+2026-07-10 15:41:38,934 DEBUG System sample cpu=0.0% ram=0.0%
+2026-07-10 15:41:40,934 DEBUG System sample cpu=0.0% ram=0.0%
+2026-07-10 15:41:42,934 DEBUG System sample cpu=0.0% ram=0.0%
+2026-07-10 15:41:47,636 INFO Offline Agent logging configured level=DEBUG
+2026-07-10 15:41:47,636 DEBUG Debug logging is active
+2026-07-10 15:41:47,709 DEBUG System sample cpu=0.0% ram=0.0%
+2026-07-10 15:41:48,433 INFO Loaded model Llama 3.2 1B Instruct with 0 MCP tools
+2026-07-10 15:41:49,810 DEBUG System sample cpu=0.0% ram=0.0%
+2026-07-10 15:41:51,911 DEBUG System sample cpu=0.0% ram=0.0%
+2026-07-10 15:41:53,933 DEBUG System sample cpu=0.0% ram=0.0%
+2026-07-10 15:41:55,934 DEBUG System sample cpu=0.0% ram=0.0%
+2026-07-10 15:41:57,934 DEBUG System sample cpu=0.0% ram=0.0%
+2026-07-10 15:41:59,934 DEBUG System sample cpu=0.0% ram=0.0%
+2026-07-10 15:42:00,452 DEBUG System sample cpu=0.0% ram=0.0%
+2026-07-10 15:42:01,230 DEBUG System sample cpu=0.0% ram=0.0%
+2026-07-10 15:42:01,447 DEBUG System sample cpu=0.0% ram=0.0%
+2026-07-10 15:42:01,934 DEBUG System sample cpu=0.0% ram=0.0%
+2026-07-10 15:42:02,114 DEBUG System sample cpu=0.0% ram=0.0%
+2026-07-10 15:42:02,297 DEBUG System sample cpu=0.0% ram=0.0%
+2026-07-10 15:42:02,497 DEBUG System sample cpu=0.0% ram=0.0%
+2026-07-10 15:42:02,680 DEBUG System sample cpu=0.0% ram=0.0%
+2026-07-10 15:42:02,864 DEBUG System sample cpu=0.0% ram=0.0%
+2026-07-10 15:42:03,013 DEBUG System sample cpu=0.0% ram=0.0%
+2026-07-10 15:42:03,934 DEBUG System sample cpu=0.0% ram=0.0%
+2026-07-10 15:42:05,934 DEBUG System sample cpu=0.0% ram=0.0%
+2026-07-10 15:42:07,934 DEBUG System sample cpu=0.0% ram=0.0%
+2026-07-10 15:42:09,933 DEBUG System sample cpu=0.0% ram=0.0%
+2026-07-10 15:42:11,934 DEBUG System sample cpu=0.0% ram=0.0%
+2026-07-10 15:42:13,934 DEBUG System sample cpu=0.0% ram=0.0%
+2026-07-10 15:42:15,934 DEBUG System sample cpu=0.0% ram=0.0%
+2026-07-10 15:42:17,933 DEBUG System sample cpu=0.0% ram=0.0%
+2026-07-10 15:42:19,934 DEBUG System sample cpu=0.0% ram=0.0%
+2026-07-10 15:42:21,933 DEBUG System sample cpu=0.0% ram=0.0%
+2026-07-10 15:42:22,982 INFO Default model set: Llama 3.2 1B Instruct
+2026-07-10 15:42:23,934 DEBUG System sample cpu=0.0% ram=0.0%
+2026-07-10 15:42:25,934 DEBUG System sample cpu=0.0% ram=0.0%
+2026-07-10 15:42:27,933 DEBUG System sample cpu=0.0% ram=0.0%
+2026-07-10 15:42:29,934 DEBUG System sample cpu=0.0% ram=0.0%
+2026-07-10 15:42:31,934 DEBUG System sample cpu=0.0% ram=0.0%
+2026-07-10 15:42:33,933 DEBUG System sample cpu=0.0% ram=0.0%
+2026-07-10 15:42:37,699 INFO Offline Agent logging configured level=DEBUG
+2026-07-10 15:42:37,700 DEBUG Debug logging is active
+2026-07-10 15:42:37,772 DEBUG System sample cpu=0.0% ram=0.0%
+2026-07-10 15:42:38,437 INFO Loaded model Llama 3.2 1B Instruct with 0 MCP tools
+2026-07-10 15:42:39,873 DEBUG System sample cpu=0.0% ram=0.0%
+2026-07-10 15:42:41,934 DEBUG System sample cpu=0.0% ram=0.0%
+2026-07-10 15:42:43,934 DEBUG System sample cpu=0.0% ram=0.0%
+2026-07-10 15:42:45,934 DEBUG System sample cpu=0.0% ram=0.0%
+2026-07-10 15:42:47,934 DEBUG System sample cpu=0.0% ram=0.0%
+2026-07-10 15:42:49,934 DEBUG System sample cpu=0.0% ram=0.0%
+2026-07-10 15:42:51,934 DEBUG System sample cpu=0.0% ram=0.0%
+2026-07-10 15:42:53,934 DEBUG System sample cpu=0.0% ram=0.0%
+2026-07-10 15:42:55,934 DEBUG System sample cpu=0.0% ram=0.0%
+2026-07-10 15:42:57,871 INFO Chat query session=4f9bf5ea-4317-4ce2-9535-f5edc60eaeb1 model=Llama 3.2 1B Instruct characters=5
+2026-07-10 15:42:57,934 DEBUG System sample cpu=0.0% ram=0.0%
+2026-07-10 15:42:59,934 DEBUG System sample cpu=0.0% ram=0.0%
+2026-07-10 15:43:01,934 DEBUG System sample cpu=0.0% ram=0.0%
+2026-07-10 15:43:03,934 DEBUG System sample cpu=0.0% ram=0.0%
+2026-07-10 15:43:05,934 DEBUG System sample cpu=0.0% ram=0.0%
+2026-07-10 15:43:07,933 DEBUG System sample cpu=0.0% ram=0.0%
+2026-07-10 15:43:09,933 DEBUG System sample cpu=0.0% ram=0.0%
+2026-07-10 15:43:11,933 DEBUG System sample cpu=0.0% ram=0.0%
+2026-07-10 15:43:13,746 DEBUG System sample cpu=0.0% ram=0.0%
+2026-07-10 15:43:13,934 DEBUG System sample cpu=0.0% ram=0.0%
+2026-07-10 15:43:15,934 DEBUG System sample cpu=0.0% ram=0.0%
+2026-07-10 15:43:17,934 DEBUG System sample cpu=0.0% ram=0.0%
+2026-07-10 15:43:19,934 DEBUG System sample cpu=0.0% ram=0.0%
+2026-07-10 15:43:21,934 DEBUG System sample cpu=0.0% ram=0.0%
+2026-07-10 15:43:23,934 DEBUG System sample cpu=0.0% ram=0.0%
+2026-07-10 15:43:25,933 DEBUG System sample cpu=0.0% ram=0.0%
+2026-07-10 15:43:27,934 DEBUG System sample cpu=0.0% ram=0.0%
+2026-07-10 15:43:29,934 DEBUG System sample cpu=0.0% ram=0.0%
+2026-07-10 15:43:31,934 DEBUG System sample cpu=0.0% ram=0.0%
+2026-07-10 15:43:33,934 DEBUG System sample cpu=0.0% ram=0.0%
+2026-07-10 15:43:35,934 DEBUG System sample cpu=0.0% ram=0.0%
+2026-07-10 15:43:37,934 DEBUG System sample cpu=0.0% ram=0.0%
+2026-07-10 15:43:39,934 DEBUG System sample cpu=0.0% ram=0.0%
+2026-07-10 15:43:41,934 DEBUG System sample cpu=0.0% ram=0.0%
+2026-07-10 15:43:43,934 DEBUG System sample cpu=0.0% ram=0.0%
+2026-07-10 15:43:45,934 DEBUG System sample cpu=0.0% ram=0.0%
+2026-07-10 15:43:47,934 DEBUG System sample cpu=0.0% ram=0.0%
+2026-07-10 15:43:49,934 DEBUG System sample cpu=0.0% ram=0.0%
+2026-07-10 15:43:51,934 DEBUG System sample cpu=0.0% ram=0.0%
+2026-07-10 15:43:53,934 DEBUG System sample cpu=0.0% ram=0.0%
+2026-07-10 15:43:54,435 INFO Chat query session=4f9bf5ea-4317-4ce2-9535-f5edc60eaeb1 model=Llama 3.2 1B Instruct characters=41
+2026-07-10 15:43:55,936 DEBUG System sample cpu=0.0% ram=0.0%
+2026-07-10 15:43:57,934 DEBUG System sample cpu=0.0% ram=0.0%
+2026-07-10 15:43:59,934 DEBUG System sample cpu=0.0% ram=0.0%
+2026-07-10 15:44:01,934 DEBUG System sample cpu=0.0% ram=0.0%
+2026-07-10 15:44:03,934 DEBUG System sample cpu=0.0% ram=0.0%
+2026-07-10 15:44:05,934 DEBUG System sample cpu=0.0% ram=0.0%
+2026-07-10 15:44:07,934 DEBUG System sample cpu=0.0% ram=0.0%
+2026-07-10 15:44:09,934 DEBUG System sample cpu=0.0% ram=0.0%
+2026-07-10 15:44:10,166 INFO Chat query session=4f9bf5ea-4317-4ce2-9535-f5edc60eaeb1 model=Llama 3.2 1B Instruct characters=38
+2026-07-10 15:44:11,934 DEBUG System sample cpu=0.0% ram=0.0%
+2026-07-10 15:44:13,936 DEBUG System sample cpu=0.0% ram=0.0%
+2026-07-10 15:44:15,934 DEBUG System sample cpu=0.0% ram=0.0%
+2026-07-10 15:44:17,933 DEBUG System sample cpu=0.0% ram=0.0%
+2026-07-10 15:44:19,934 DEBUG System sample cpu=0.0% ram=0.0%
+2026-07-10 15:44:21,935 DEBUG System sample cpu=0.0% ram=0.0%
+2026-07-10 15:44:23,934 DEBUG System sample cpu=0.0% ram=0.0%
+2026-07-10 15:44:25,934 DEBUG System sample cpu=0.0% ram=0.0%
+2026-07-10 15:44:27,935 DEBUG System sample cpu=0.0% ram=0.0%
+2026-07-10 15:44:29,934 DEBUG System sample cpu=0.0% ram=0.0%
+2026-07-10 15:44:31,934 DEBUG System sample cpu=0.0% ram=0.0%
+2026-07-10 15:44:33,934 DEBUG System sample cpu=0.0% ram=0.0%
+2026-07-10 15:44:35,935 DEBUG System sample cpu=0.0% ram=0.0%
+2026-07-10 15:44:37,934 DEBUG System sample cpu=0.0% ram=0.0%
+2026-07-10 15:44:39,934 DEBUG System sample cpu=0.0% ram=0.0%
+2026-07-10 15:44:41,934 DEBUG System sample cpu=0.0% ram=0.0%
+2026-07-10 15:44:43,934 DEBUG System sample cpu=0.0% ram=0.0%
+2026-07-10 15:44:45,934 DEBUG System sample cpu=0.0% ram=0.0%
+2026-07-10 15:44:47,934 DEBUG System sample cpu=0.0% ram=0.0%
+2026-07-10 15:44:49,935 DEBUG System sample cpu=0.0% ram=0.0%
+2026-07-10 15:44:51,934 DEBUG System sample cpu=0.0% ram=0.0%
+2026-07-10 15:44:53,934 DEBUG System sample cpu=0.0% ram=0.0%
+2026-07-10 15:44:55,935 DEBUG System sample cpu=0.0% ram=0.0%
+2026-07-10 15:44:57,935 DEBUG System sample cpu=0.0% ram=0.0%
+2026-07-10 15:44:59,935 DEBUG System sample cpu=0.0% ram=0.0%
+2026-07-10 15:45:01,935 DEBUG System sample cpu=0.0% ram=0.0%
+2026-07-10 15:45:03,935 DEBUG System sample cpu=0.0% ram=0.0%
+2026-07-10 15:45:05,934 DEBUG System sample cpu=0.0% ram=0.0%
+2026-07-10 15:45:07,934 DEBUG System sample cpu=0.0% ram=0.0%
+2026-07-10 15:45:09,934 DEBUG System sample cpu=0.0% ram=0.0%
+2026-07-10 15:45:11,934 DEBUG System sample cpu=0.0% ram=0.0%
+2026-07-10 15:45:13,935 DEBUG System sample cpu=0.0% ram=0.0%
+2026-07-10 15:45:15,934 DEBUG System sample cpu=0.0% ram=0.0%
+2026-07-10 15:45:17,934 DEBUG System sample cpu=0.0% ram=0.0%
+2026-07-10 15:45:19,934 DEBUG System sample cpu=0.0% ram=0.0%
+2026-07-10 15:45:21,934 DEBUG System sample cpu=0.0% ram=0.0%
+2026-07-10 15:45:23,935 DEBUG System sample cpu=0.0% ram=0.0%
+2026-07-10 15:45:25,935 DEBUG System sample cpu=0.0% ram=0.0%
+2026-07-10 15:45:27,933 DEBUG System sample cpu=0.0% ram=0.0%
+2026-07-10 15:45:29,934 DEBUG System sample cpu=0.0% ram=0.0%
+2026-07-10 15:45:31,934 DEBUG System sample cpu=0.0% ram=0.0%
+2026-07-10 15:45:33,935 DEBUG System sample cpu=0.0% ram=0.0%
+2026-07-10 15:45:35,935 DEBUG System sample cpu=0.0% ram=0.0%
+2026-07-10 15:45:37,935 DEBUG System sample cpu=0.0% ram=0.0%
+2026-07-10 15:45:39,935 DEBUG System sample cpu=0.0% ram=0.0%
+2026-07-10 15:45:41,935 DEBUG System sample cpu=0.0% ram=0.0%
+2026-07-10 15:45:43,935 DEBUG System sample cpu=0.0% ram=0.0%
+2026-07-10 15:45:45,935 DEBUG System sample cpu=0.0% ram=0.0%
+2026-07-10 15:45:47,935 DEBUG System sample cpu=0.0% ram=0.0%
+2026-07-10 15:45:49,934 DEBUG System sample cpu=0.0% ram=0.0%
+2026-07-10 15:45:51,934 DEBUG System sample cpu=0.0% ram=0.0%
+2026-07-10 15:45:53,935 DEBUG System sample cpu=0.0% ram=0.0%
+2026-07-10 15:45:55,934 DEBUG System sample cpu=0.0% ram=0.0%
+2026-07-10 15:45:57,934 DEBUG System sample cpu=0.0% ram=0.0%
+2026-07-10 15:45:59,934 DEBUG System sample cpu=0.0% ram=0.0%
+2026-07-10 15:46:01,935 DEBUG System sample cpu=0.0% ram=0.0%
+2026-07-10 15:46:03,934 DEBUG System sample cpu=0.0% ram=0.0%
+2026-07-10 15:46:05,934 DEBUG System sample cpu=0.0% ram=0.0%
+2026-07-10 15:46:07,933 DEBUG System sample cpu=0.0% ram=0.0%
+2026-07-10 15:46:09,933 DEBUG System sample cpu=0.0% ram=0.0%
+2026-07-10 15:46:11,935 DEBUG System sample cpu=0.0% ram=0.0%
+2026-07-10 15:46:13,934 DEBUG System sample cpu=0.0% ram=0.0%
+2026-07-10 15:46:15,934 DEBUG System sample cpu=0.0% ram=0.0%
+2026-07-10 15:46:17,934 DEBUG System sample cpu=0.0% ram=0.0%
+2026-07-10 15:46:19,934 DEBUG System sample cpu=0.0% ram=0.0%
+2026-07-10 15:46:21,933 DEBUG System sample cpu=0.0% ram=0.0%
+2026-07-10 15:46:23,935 DEBUG System sample cpu=0.0% ram=0.0%
+2026-07-10 15:46:25,934 DEBUG System sample cpu=0.0% ram=0.0%
+2026-07-10 15:46:27,936 DEBUG System sample cpu=0.0% ram=0.0%
+2026-07-10 15:46:29,934 DEBUG System sample cpu=0.0% ram=0.0%
+2026-07-10 15:46:31,934 DEBUG System sample cpu=0.0% ram=0.0%
+2026-07-10 15:46:33,935 DEBUG System sample cpu=0.0% ram=0.0%
+2026-07-10 15:46:35,934 DEBUG System sample cpu=0.0% ram=0.0%
+2026-07-10 15:46:37,933 DEBUG System sample cpu=0.0% ram=0.0%
+2026-07-10 15:46:39,935 DEBUG System sample cpu=0.0% ram=0.0%
+2026-07-10 15:46:41,934 DEBUG System sample cpu=0.0% ram=0.0%
+2026-07-10 15:46:43,934 DEBUG System sample cpu=0.0% ram=0.0%
+2026-07-10 15:46:45,934 DEBUG System sample cpu=0.0% ram=0.0%
+2026-07-10 15:46:47,935 DEBUG System sample cpu=0.0% ram=0.0%
+2026-07-10 15:46:49,934 DEBUG System sample cpu=0.0% ram=0.0%
+2026-07-10 15:46:51,935 DEBUG System sample cpu=0.0% ram=0.0%
+2026-07-10 15:46:53,935 DEBUG System sample cpu=0.0% ram=0.0%
+2026-07-10 15:46:55,935 DEBUG System sample cpu=0.0% ram=0.0%
+2026-07-10 15:46:57,934 DEBUG System sample cpu=0.0% ram=0.0%
+2026-07-10 15:46:59,935 DEBUG System sample cpu=0.0% ram=0.0%
+2026-07-10 15:47:01,935 DEBUG System sample cpu=0.0% ram=0.0%
+2026-07-10 15:47:03,935 DEBUG System sample cpu=0.0% ram=0.0%
+2026-07-10 15:47:07,086 INFO Offline Agent logging configured level=DEBUG
+2026-07-10 15:47:07,087 DEBUG Debug logging is active
+2026-07-10 15:47:07,161 DEBUG System sample cpu=0.0% ram=0.0%
+2026-07-10 15:47:07,934 INFO Loaded model Llama 3.2 1B Instruct with 0 MCP tools
+2026-07-10 15:47:09,062 DEBUG System sample cpu=0.0% ram=0.0%
+2026-07-10 15:47:10,963 DEBUG System sample cpu=0.0% ram=0.0%
+2026-07-10 15:47:12,935 DEBUG System sample cpu=0.0% ram=0.0%
+2026-07-10 15:47:14,934 DEBUG System sample cpu=0.0% ram=0.0%
+2026-07-10 15:47:16,935 DEBUG System sample cpu=0.0% ram=0.0%
+2026-07-10 15:47:17,729 DEBUG System sample cpu=0.0% ram=0.0%
+2026-07-10 15:47:18,935 DEBUG System sample cpu=0.0% ram=0.0%
+2026-07-10 15:47:20,935 DEBUG System sample cpu=0.0% ram=0.0%
+2026-07-10 15:47:22,935 DEBUG System sample cpu=0.0% ram=0.0%
+2026-07-10 15:47:24,935 DEBUG System sample cpu=0.0% ram=0.0%
+2026-07-10 15:47:26,935 DEBUG System sample cpu=0.0% ram=0.0%
+2026-07-10 15:47:28,935 DEBUG System sample cpu=0.0% ram=0.0%
+2026-07-10 15:47:30,935 DEBUG System sample cpu=0.0% ram=0.0%
+2026-07-10 15:47:32,935 DEBUG System sample cpu=0.0% ram=0.0%
+2026-07-10 15:47:34,935 DEBUG System sample cpu=0.0% ram=0.0%
+2026-07-10 15:47:36,935 DEBUG System sample cpu=0.0% ram=0.0%
+2026-07-10 15:47:38,935 DEBUG System sample cpu=0.0% ram=0.0%
+2026-07-10 15:47:40,935 DEBUG System sample cpu=0.0% ram=0.0%
+2026-07-10 15:47:42,935 DEBUG System sample cpu=0.0% ram=0.0%
+2026-07-10 15:47:44,935 DEBUG System sample cpu=0.0% ram=0.0%
+2026-07-10 15:47:46,935 DEBUG System sample cpu=0.0% ram=0.0%
+2026-07-10 15:47:48,935 DEBUG System sample cpu=0.0% ram=0.0%
+2026-07-10 15:47:50,935 DEBUG System sample cpu=0.0% ram=0.0%
+2026-07-10 15:47:52,480 INFO Offline Agent logging configured level=INFO
+2026-07-10 15:47:52,481 INFO Settings saved
+2026-07-10 15:48:24,536 INFO Model catalog updated available=5 failed=0
+2026-07-10 15:48:46,227 INFO Chat query session=7f4e1304-b265-4a2d-9af3-ae3b2a421676 model=Llama 3.2 1B Instruct characters=21
+2026-07-10 15:49:03,255 INFO Chat query session=7f4e1304-b265-4a2d-9af3-ae3b2a421676 model=Llama 3.2 1B Instruct characters=42
+2026-07-10 15:52:00,200 INFO Offline Agent logging configured level=INFO
+2026-07-10 15:52:01,139 INFO Loaded model Llama 3.2 1B Instruct with 0 MCP tools
+2026-07-10 15:53:01,940 INFO Offline Agent cleanup started
+2026-07-10 15:53:01,992 INFO Offline Agent cleanup completed
+2026-07-10 15:54:25,611 INFO Offline Agent logging configured level=INFO
+2026-07-10 15:54:26,539 INFO Loaded model Llama 3.2 1B Instruct with 0 MCP tools
+2026-07-10 15:54:48,955 INFO Chat query session=dda72004-058c-4356-8d8f-d44fc8116c1e model=Llama 3.2 1B Instruct characters=24
+2026-07-10 15:55:27,909 INFO Offline Agent cleanup started
+2026-07-10 15:55:27,965 INFO Offline Agent cleanup completed
+2026-07-10 15:55:32,752 INFO Offline Agent logging configured level=INFO
+2026-07-10 15:55:33,640 INFO Loaded model Llama 3.2 1B Instruct with 0 MCP tools
+2026-07-10 15:55:45,141 INFO Model catalog updated available=5 failed=0
+2026-07-10 15:55:49,826 INFO Offline Agent cleanup started
+2026-07-10 15:55:49,881 INFO Offline Agent cleanup completed
+2026-07-11 19:34:01,879 INFO Offline Agent logging configured level=INFO
+2026-07-11 19:34:03,258 INFO Loaded model Llama 3.2 1B Instruct with 0 MCP tools
+2026-07-11 19:34:05,194 INFO Offline Agent cleanup started
+2026-07-11 19:34:05,244 INFO Offline Agent cleanup completed
+2026-07-11 19:38:14,739 INFO Offline Agent logging configured level=INFO
+2026-07-11 19:38:15,754 INFO Loaded model Llama 3.2 1B Instruct with 0 MCP tools
+2026-07-11 19:38:43,107 INFO Offline Agent logging configured level=INFO
+2026-07-11 19:40:19,969 INFO Offline Agent cleanup started
+2026-07-11 19:40:20,034 INFO Offline Agent cleanup completed
+2026-07-11 19:41:33,869 INFO Offline Agent logging configured level=INFO
+2026-07-11 19:41:34,851 INFO Loaded model Llama 3.2 1B Instruct with 0 MCP tools
+2026-07-11 19:41:42,758 INFO Chat query session=bc04fe06-f9ff-4cbc-8f12-91cb960bea9a model=Llama 3.2 1B Instruct characters=56
+2026-07-11 19:41:43,624 INFO Chat query session=bc04fe06-f9ff-4cbc-8f12-91cb960bea9a model=Llama 3.2 1B Instruct characters=1607
+2026-07-11 19:41:46,395 INFO Offline Agent logging configured level=INFO
+2026-07-11 19:41:47,351 INFO Loaded model Llama 3.2 1B Instruct with 0 MCP tools
+2026-07-11 19:41:55,028 INFO Chat query session=75905a0b-3f26-4f27-92e6-725dca6f4956 model=Llama 3.2 1B Instruct characters=1621
+2026-07-11 19:42:55,416 INFO Offline Agent cleanup started
+2026-07-11 19:42:55,473 INFO Offline Agent cleanup completed
+2026-07-11 19:43:38,109 INFO Offline Agent logging configured level=INFO
+2026-07-11 19:43:39,056 INFO Loaded model Llama 3.2 1B Instruct with 0 MCP tools
+2026-07-11 19:43:41,602 INFO Models view changed: List
+2026-07-11 19:43:43,403 INFO Models view changed: Small cards
+2026-07-11 19:44:58,845 INFO Offline Agent cleanup started
+2026-07-11 19:44:58,879 INFO Offline Agent cleanup completed
+2026-07-11 19:45:02,075 INFO Offline Agent logging configured level=INFO
+2026-07-11 19:45:02,948 INFO Loaded model Llama 3.2 1B Instruct with 0 MCP tools
+2026-07-11 19:46:21,977 INFO Offline Agent cleanup started
+2026-07-11 19:46:22,029 INFO Offline Agent cleanup completed
+2026-07-11 19:46:26,174 INFO Offline Agent logging configured level=INFO
+2026-07-11 19:46:27,048 INFO Loaded model Llama 3.2 1B Instruct with 0 MCP tools
+2026-07-11 19:46:30,967 INFO Models view changed: Large cards
+2026-07-11 19:46:32,032 INFO Models view changed: List
+2026-07-11 19:46:32,650 INFO Models view changed: Small cards
+2026-07-11 19:46:33,217 INFO Models view changed: Large cards
+2026-07-11 19:46:34,383 INFO Models view changed: List
+2026-07-11 19:46:37,650 INFO Models view changed: Small cards
+2026-07-11 19:46:38,266 INFO Models view changed: Large cards
+2026-07-11 19:47:01,262 INFO Offline Agent cleanup started
+2026-07-11 19:47:01,311 INFO Offline Agent cleanup completed
+2026-07-11 19:47:53,642 INFO Offline Agent logging configured level=INFO
+2026-07-11 19:47:54,546 INFO Loaded model Llama 3.2 1B Instruct with 0 MCP tools
+2026-07-11 19:48:00,807 INFO Theme changed: Glass
+2026-07-11 19:48:07,264 INFO Models view changed: List
+2026-07-11 19:48:08,216 INFO Models view changed: Small cards
+2026-07-11 19:48:11,170 INFO Theme changed: Classic
+2026-07-11 19:48:26,092 INFO Cache cleared files=0 bytes=0
+2026-07-11 19:48:35,762 INFO Offline Agent cleanup started
+2026-07-11 19:48:35,817 INFO Offline Agent cleanup completed
+2026-07-11 19:49:25,590 INFO Offline Agent logging configured level=INFO
+2026-07-11 19:49:26,546 INFO Loaded model Llama 3.2 1B Instruct with 0 MCP tools
+2026-07-11 19:49:30,818 INFO Theme changed: Glass
+2026-07-11 19:49:48,072 INFO Chat query session=b0f2b46d-f44c-4c41-9997-6c088f1d4c67 model=Llama 3.2 1B Instruct characters=46
+2026-07-11 19:50:25,188 INFO Chat query session=b0f2b46d-f44c-4c41-9997-6c088f1d4c67 model=Llama 3.2 1B Instruct characters=83
+2026-07-11 19:50:39,305 INFO Chat query session=b0f2b46d-f44c-4c41-9997-6c088f1d4c67 model=Llama 3.2 1B Instruct characters=83
+2026-07-11 19:50:53,241 INFO Chat query session=b0f2b46d-f44c-4c41-9997-6c088f1d4c67 model=Llama 3.2 1B Instruct characters=96
+2026-07-11 19:51:15,760 INFO Offline Agent cleanup started
+2026-07-11 19:51:15,809 INFO Offline Agent cleanup completed
+2026-07-11 19:52:23,869 INFO Offline Agent logging configured level=INFO
+2026-07-11 19:52:24,842 INFO Loaded model Llama 3.2 1B Instruct with 0 MCP tools
+2026-07-11 19:52:32,135 INFO Theme changed: Classic
+2026-07-11 19:52:44,408 INFO Models view changed: List
+2026-07-11 19:52:45,660 INFO Models view changed: Large cards
+2026-07-11 19:52:46,309 INFO Models view changed: Small cards
+2026-07-11 19:54:06,783 INFO Offline Agent cleanup started
+2026-07-11 19:54:06,839 INFO Offline Agent cleanup completed
+2026-07-11 19:54:45,640 INFO Offline Agent logging configured level=INFO
+2026-07-11 19:54:46,623 INFO Loaded model Llama 3.2 1B Instruct with 0 MCP tools
+2026-07-11 19:55:20,763 INFO Chat query session=ffd241fa-bebb-4cab-8e63-5e2075278ce2 model=Llama 3.2 1B Instruct characters=95
+2026-07-11 19:55:40,459 INFO Chat query session=ffd241fa-bebb-4cab-8e63-5e2075278ce2 model=Llama 3.2 1B Instruct characters=152
+2026-07-11 19:56:06,981 INFO Offline Agent cleanup started
+2026-07-11 19:56:07,033 INFO Offline Agent cleanup completed
+2026-07-11 19:56:12,937 INFO Offline Agent logging configured level=INFO
+2026-07-11 19:56:13,837 INFO Loaded model Llama 3.2 1B Instruct with 0 MCP tools
+2026-07-11 19:56:15,257 INFO Models view changed: List
+2026-07-11 19:56:15,906 INFO Models view changed: Large cards
+2026-07-11 19:56:16,753 INFO Models view changed: Small cards
+2026-07-11 19:56:17,452 INFO Models view changed: List
+2026-07-11 19:56:21,257 INFO Models view changed: Small cards
+2026-07-11 19:56:28,182 INFO Chat query session=42991cfd-2b6d-4370-80e6-e59c837d5d36 model=Llama 3.2 1B Instruct characters=95
+2026-07-11 19:56:43,284 INFO Theme changed: Glass
+2026-07-11 19:57:02,726 INFO Theme changed: Classic
+2026-07-11 19:58:56,461 INFO Offline Agent cleanup started
+2026-07-11 19:58:56,513 INFO Offline Agent cleanup completed
+2026-07-11 19:59:01,608 INFO Offline Agent logging configured level=INFO
+2026-07-11 19:59:02,525 INFO Loaded model Llama 3.2 1B Instruct with 0 MCP tools
+2026-07-11 19:59:23,854 INFO Chat query session=29297341-28d0-4075-8fcd-1954775a4366 model=Llama 3.2 1B Instruct characters=95
+2026-07-11 19:59:32,831 INFO Offline Agent cleanup started
+2026-07-11 19:59:32,879 INFO Offline Agent cleanup completed
+2026-07-11 20:00:30,341 INFO Offline Agent logging configured level=INFO
+2026-07-11 20:00:31,333 INFO Loaded model Llama 3.2 1B Instruct with 0 MCP tools
+2026-07-11 20:00:43,142 INFO Theme changed: Glass
+2026-07-11 20:00:48,577 INFO Theme changed: Classic
+2026-07-11 20:01:08,050 INFO Model catalog updated available=9 failed=0
+2026-07-11 20:01:18,129 INFO Models view changed: List
+2026-07-11 20:01:24,247 INFO Models view changed: Small cards
+2026-07-11 20:01:24,883 INFO Models view changed: Large cards
+2026-07-11 20:01:26,017 INFO Models view changed: Small cards
+2026-07-11 20:01:50,754 INFO Offline Agent cleanup started
+2026-07-11 20:01:50,807 INFO Offline Agent cleanup completed
+2026-07-11 20:04:06,034 INFO Offline Agent logging configured level=INFO
+2026-07-11 20:04:06,932 INFO Loaded model Llama 3.2 1B Instruct with 0 MCP tools
+2026-07-11 20:04:12,450 INFO Saved 1 MCP servers
+2026-07-11 20:04:12,451 INFO Added filesystem MCP sample for /Users/harish/Downloads/onpremai/chat
+2026-07-11 20:04:26,997 INFO Saved 0 MCP servers
+2026-07-11 20:04:41,071 INFO Offline Agent cleanup started
+2026-07-11 20:04:41,129 INFO Offline Agent cleanup completed
+2026-07-11 20:05:08,255 INFO Offline Agent logging configured level=INFO
+2026-07-11 20:05:09,230 INFO Loaded model Llama 3.2 1B Instruct with 0 MCP tools
+2026-07-11 20:05:11,907 INFO Chat query session=0a9885a0-aee1-418d-a88c-b938ab70361f model=Llama 3.2 1B Instruct characters=5
+2026-07-11 20:05:18,068 INFO Chat query session=0a9885a0-aee1-418d-a88c-b938ab70361f model=Llama 3.2 1B Instruct characters=5
+2026-07-11 20:05:21,962 INFO Offline Agent cleanup started
+2026-07-11 20:05:22,012 INFO Offline Agent cleanup completed
+2026-07-11 20:13:26,408 INFO Offline Agent logging configured level=INFO
+2026-07-11 20:13:27,161 INFO Loaded model Llama 3.2 1B Instruct with 0 MCP tools
+2026-07-11 20:13:48,518 INFO Offline Agent cleanup started
+2026-07-11 20:13:48,565 INFO Offline Agent cleanup completed
+2026-07-11 21:14:23,363 INFO Offline Agent logging configured level=INFO
+2026-07-11 21:14:24,338 INFO Loaded model Llama 3.2 1B Instruct with 0 MCP tools
+2026-07-11 21:14:33,691 INFO Theme changed: Glass
+2026-07-11 21:14:37,910 INFO Theme changed: Classic
+2026-07-11 21:14:44,351 INFO Chat query session=9b09d30e-8db7-4fd7-a62d-5d75447a8ed5 model=Llama 3.2 1B Instruct characters=27
+2026-07-11 21:15:49,419 INFO Chat query session=9b09d30e-8db7-4fd7-a62d-5d75447a8ed5 model=Llama 3.2 1B Instruct characters=19
+2026-07-11 21:15:58,887 INFO Chat query session=9b09d30e-8db7-4fd7-a62d-5d75447a8ed5 model=Llama 3.2 1B Instruct characters=10
+2026-07-11 21:17:15,158 INFO Offline Agent cleanup started
+2026-07-11 21:17:15,217 INFO Offline Agent cleanup completed
+2026-07-11 21:17:17,993 INFO Offline Agent logging configured level=INFO
+2026-07-11 21:17:18,758 INFO Loaded model Llama 3.2 1B Instruct with 0 MCP tools
+2026-07-11 21:18:01,903 INFO Chat query session=4906e19e-fca3-49dd-857c-026ac107ffea model=Llama 3.2 1B Instruct characters=21
+2026-07-11 21:18:15,435 INFO Chat query session=4906e19e-fca3-49dd-857c-026ac107ffea model=Llama 3.2 1B Instruct characters=32
+2026-07-11 21:20:24,474 INFO Model catalog updated available=9 failed=0
+2026-07-11 21:20:34,267 INFO Model download started: Qwen2.5 3B Instruct
+2026-07-11 21:21:11,084 INFO Model download completed and activated: Qwen2.5 3B Instruct
+2026-07-11 21:21:11,887 INFO Loaded model Qwen2.5 3B Instruct with 0 MCP tools
+2026-07-11 21:21:29,874 INFO Chat query session=4906e19e-fca3-49dd-857c-026ac107ffea model=Qwen2.5 3B Instruct characters=21
+2026-07-11 21:21:43,776 INFO Chat query session=4906e19e-fca3-49dd-857c-026ac107ffea model=Qwen2.5 3B Instruct characters=31
+2026-07-11 21:22:44,573 INFO Offline Agent cleanup started
+2026-07-11 21:22:44,620 INFO Offline Agent cleanup completed
+2026-07-11 21:25:01,112 INFO Offline Agent logging configured level=INFO
+2026-07-11 21:25:01,863 INFO Loaded model Qwen2.5 3B Instruct with 0 MCP tools
+2026-07-11 21:25:07,392 INFO Models view changed: List
+2026-07-11 21:25:10,293 INFO Default model set: Qwen2.5 3B Instruct
+2026-07-11 21:29:07,149 INFO Saved 1 MCP servers
+2026-07-11 21:29:20,228 INFO Models view changed: Small cards
+2026-07-11 21:29:31,056 INFO Offline Agent cleanup started
+2026-07-11 21:29:31,123 INFO Offline Agent cleanup completed
+2026-07-11 21:30:21,380 INFO Offline Agent logging configured level=INFO
+2026-07-11 21:31:17,822 INFO Offline Agent cleanup started
+2026-07-11 21:31:17,838 INFO Offline Agent cleanup completed
+2026-07-11 21:33:02,178 INFO Offline Agent logging configured level=INFO
+2026-07-11 21:33:53,195 INFO Saved 0 MCP servers
+2026-07-11 21:34:07,728 INFO Theme changed: Glass
+2026-07-11 21:34:18,304 INFO Theme changed: Classic
+2026-07-11 21:34:29,919 INFO Offline Agent cleanup started
+2026-07-11 21:34:29,941 INFO Offline Agent cleanup completed
+2026-07-11 21:34:34,006 INFO Offline Agent logging configured level=INFO
+2026-07-11 21:34:34,760 INFO Loaded model Qwen2.5 3B Instruct with 0 MCP tools
+2026-07-11 21:34:39,362 INFO Saved 1 MCP servers
+2026-07-11 21:34:39,363 INFO Configured OpenRouter remote MCP through mcp-remote
+2026-07-11 21:34:42,378 WARNING Skipping unavailable MCP server openrouter: MCP command "npx" is not installed or is not on PATH
+2026-07-11 21:34:45,294 INFO Saved 1 MCP servers
+2026-07-11 21:34:47,594 WARNING Skipping unavailable MCP server openrouter: MCP command "npx" is not installed or is not on PATH
+2026-07-11 21:35:05,951 INFO Theme changed: Glass
+2026-07-11 21:35:07,401 INFO Theme changed: Classic
+2026-07-11 21:35:12,903 INFO Chat query session=5e8b816b-d908-4eba-a273-29970d7a5904 model=Qwen2.5 3B Instruct characters=39
+2026-07-11 21:35:27,625 INFO Chat query session=5e8b816b-d908-4eba-a273-29970d7a5904 model=Qwen2.5 3B Instruct characters=2
+2026-07-11 21:35:36,413 INFO Chat query session=5e8b816b-d908-4eba-a273-29970d7a5904 model=Qwen2.5 3B Instruct characters=32
+2026-07-11 21:35:52,846 INFO Chat query session=5e8b816b-d908-4eba-a273-29970d7a5904 model=Qwen2.5 3B Instruct characters=47
+2026-07-11 21:37:49,983 INFO Offline Agent cleanup started
+2026-07-11 21:37:50,012 INFO Offline Agent cleanup completed
+2026-07-11 21:38:25,845 INFO Offline Agent logging configured level=INFO
+2026-07-11 21:38:26,557 INFO Loaded model Qwen2.5 3B Instruct with 0 MCP tools
+2026-07-11 21:38:27,824 INFO Offline Agent cleanup started
+2026-07-11 21:38:27,870 INFO Offline Agent cleanup completed
+2026-07-11 21:39:46,819 INFO Offline Agent logging configured level=INFO
+2026-07-11 21:39:47,476 INFO Loaded model Qwen2.5 3B Instruct with 0 MCP tools
+2026-07-11 21:40:33,654 INFO Cache cleared files=0 bytes=0
+2026-07-11 21:40:36,402 INFO Offline Agent logging configured level=INFO
+2026-07-11 21:40:36,402 INFO Settings saved
+2026-07-11 21:40:40,420 INFO Offline Agent cleanup started
+2026-07-11 21:40:40,460 INFO Offline Agent cleanup completed
+2026-07-11 21:40:57,357 INFO Offline Agent logging configured level=INFO
+2026-07-11 21:40:58,055 INFO Loaded model Qwen2.5 3B Instruct with 0 MCP tools
+2026-07-11 21:41:09,848 INFO Offline Agent cleanup started
+2026-07-11 21:41:09,887 INFO Offline Agent cleanup completed
+2026-07-11 21:42:37,867 INFO Offline Agent logging configured level=INFO
+2026-07-11 21:42:38,561 INFO Loaded model Qwen2.5 3B Instruct with 0 MCP tools
+2026-07-11 21:43:31,120 INFO Cache cleared files=0 bytes=0
+2026-07-11 21:43:44,113 INFO Saved 0 MCP servers
+2026-07-11 21:43:45,030 INFO Saved 1 MCP servers
+2026-07-11 21:43:45,031 INFO Added filesystem MCP sample for /Users/harish/Downloads/onpremai/chat
+2026-07-11 21:43:46,680 INFO Saved 0 MCP servers
+2026-07-11 21:43:59,249 INFO Chat query session=20273c6a-1b9e-4941-aa2c-365eb5b8ddc5 model=Qwen2.5 3B Instruct characters=26
+2026-07-11 21:44:18,565 INFO Chat query session=20273c6a-1b9e-4941-aa2c-365eb5b8ddc5 model=Qwen2.5 3B Instruct characters=27
+2026-07-11 21:44:55,948 INFO Chat query session=20273c6a-1b9e-4941-aa2c-365eb5b8ddc5 model=Qwen2.5 3B Instruct characters=33
+2026-07-11 21:45:16,531 INFO Chat query session=20273c6a-1b9e-4941-aa2c-365eb5b8ddc5 model=Qwen2.5 3B Instruct characters=51
+2026-07-11 21:45:36,457 INFO Chat query session=20273c6a-1b9e-4941-aa2c-365eb5b8ddc5 model=Qwen2.5 3B Instruct characters=73
+2026-07-11 21:45:55,443 INFO Chat query session=20273c6a-1b9e-4941-aa2c-365eb5b8ddc5 model=Qwen2.5 3B Instruct characters=73
+2026-07-11 21:46:51,471 INFO Offline Agent cleanup started
+2026-07-11 21:46:51,506 INFO Offline Agent cleanup completed
+2026-07-11 21:50:29,656 INFO Offline Agent logging configured level=INFO
+2026-07-11 21:50:30,459 INFO Loaded model Qwen2.5 3B Instruct with 0 MCP tools
+2026-07-11 21:50:35,530 INFO Chat query session=92028b9b-5099-4fba-b7d0-19c8e9f788bf model=Qwen2.5 3B Instruct characters=365
+2026-07-11 22:00:20,266 INFO Offline Agent cleanup started
+2026-07-11 22:00:20,323 INFO Offline Agent cleanup completed
+2026-07-12 07:37:46,794 INFO Offline Agent logging configured level=INFO
+2026-07-12 07:37:48,545 INFO Loaded model Qwen2.5 3B Instruct with 0 MCP tools
+2026-07-12 07:38:22,360 INFO Offline Agent cleanup started
+2026-07-12 07:38:22,404 INFO Offline Agent cleanup completed
+2026-07-13 13:25:25,285 INFO Offline Agent logging configured level=INFO
+2026-07-13 13:25:26,995 INFO Loaded model Qwen2.5 3B Instruct with 0 MCP tools
+2026-07-13 13:25:42,975 INFO Chat query session=d8649f8c-f9be-48a0-b0d0-46a9bd0e2993 model=Qwen2.5 3B Instruct characters=22
+2026-07-13 13:26:18,910 INFO Offline Agent cleanup started
+2026-07-13 13:26:18,960 INFO Offline Agent cleanup completed
+2026-07-13 13:33:51,359 INFO Offline Agent logging configured level=INFO
+2026-07-13 13:33:52,997 INFO Loaded model Qwen2.5 3B Instruct with 0 MCP tools
+2026-07-13 13:34:06,435 INFO Offline Agent cleanup started
+2026-07-13 13:34:06,478 INFO Offline Agent cleanup completed
